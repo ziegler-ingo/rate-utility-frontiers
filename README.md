@@ -1,6 +1,6 @@
-# Rate--Utility Frontiers for Language Encodings
+# Rate-Utility Frontiers for Language Encodings
 
-Code and released artifacts for **Rate--Utility Frontiers for Language Encodings: Comparing Tokens, Bytes, and Pixels under Controlled Linguistic Content**.
+Code and released artifacts for the paper [Rate-Utility Frontiers for Language Encodings: Comparing Tokens, Bytes, and Pixels under Controlled Linguistic Content](https://arxiv.org/abs/2607.16117).
 
 This repository compares three ways of representing the same text:
 
@@ -8,7 +8,7 @@ This repository compares three ways of representing the same text:
 - raw UTF-8 bytes
 - rendered pixel patches
 
-The central idea is to separate three quantities that are often mixed together in encoding comparisons: how many input positions an encoding creates, how much latent capacity a model is allowed to keep, and which task-relevant information survives compression. The experiments use parallel SIB-200 sentences so the linguistic content is fixed, then sweep a shared bottleneck width to trace rate--utility frontiers.
+The central idea is to separate three quantities that are often mixed together in encoding comparisons: how many input positions an encoding creates, how much latent capacity a model is allowed to keep, and which task-relevant information survives compression. The experiments use parallel SIB-200 sentences so the linguistic content is fixed, then sweep a shared bottleneck width to trace rate-utility frontiers.
 
 ## What is Included
 
@@ -173,5 +173,13 @@ Each training command writes a `config.json`, `train.jsonl`, and `best.pt` under
 If you use our code (renderer or otherwise), please cite the following paper:
 
 ```text
-tbd
+@misc{ziegler2026rateutilityfrontierslanguageencodings,
+      title={Rate-Utility Frontiers for Language Encodings: Comparing Tokens, Bytes, and Pixels Under Controlled Linguistic Content}, 
+      author={Ingo Ziegler and Martin Krebs and Desmond Elliott},
+      year={2026},
+      eprint={2607.16117},
+      archivePrefix={arXiv},
+      primaryClass={cs.CL},
+      url={https://arxiv.org/abs/2607.16117}, 
+}
 ```
